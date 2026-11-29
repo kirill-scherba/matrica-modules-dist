@@ -36,14 +36,23 @@ def get(url, raw=False):
     return body.decode() if raw else json.loads(body)
 
 
-def module_manifest(repo, branch):
-    """module.json of a repository; main and master are both tried, because both are in use."""
-    for name in (branch, "master"):
+def module_manifest(repo, branch, ref=""):
+    """module.json of a repository.
+
+    Read **at the release tag** when there is one (ref), not from the branch: a manifest that changed
+    after the release would otherwise describe a binary that does not have what it promises - the
+    catalogue offered goals 0.2.2 with an /agent.md endpoint that only 0.2.6 has (29.11.2026). The
+    branch is the fallback for a release made before module.json existed.
+    """
+    tried = []
+    for name in [ref, branch, "master"]:
+        if not name:
+            continue
         try:
             return json.loads(get(f"{RAW}/{repo}/{name}/module.json", raw=True))
         except Exception as exc:  # noqa: BLE001
-            last = exc
-    print(f"  {repo}: no module.json ({last})", file=sys.stderr)
+            tried.append(f"{name}: {exc}")
+    print(f"  {repo}: no module.json ({'; '.join(tried)})", file=sys.stderr)
     return None
 
 
@@ -89,14 +98,14 @@ def build():
     for src in sources["repos"]:
         repo = src["repo"]
         print(repo)
-        manifest = module_manifest(repo, src.get("branch", BRANCH))
-        if not manifest:
-            continue
         release = newest_release(repo)
         if not release:
             print(f"  {repo}: no release", file=sys.stderr)
             continue
         version = release["tag_name"].lstrip("v")
+        manifest = module_manifest(repo, src.get("branch", BRANCH), release["tag_name"])
+        if not manifest:
+            continue
         assets = collect_assets(release, manifest, version)
         if not assets:
             continue
