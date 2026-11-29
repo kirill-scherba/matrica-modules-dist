@@ -111,6 +111,10 @@ def build():
         # installation would never register it, and the tools would exist for nobody (27.11.2026).
         if manifest.get("mcp"):
             version_entry["mcp"] = manifest["mcp"]
+        # A module may also serve a reference for the agent (where its data lives, what the fields
+        # mean); the installation collects them into one document (29.11.2026).
+        if manifest.get("agent"):
+            version_entry["agent"] = manifest["agent"]
         modules.append({
             "id": manifest["id"],
             "names": manifest.get("names") or {},
