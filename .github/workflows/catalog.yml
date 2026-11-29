@@ -10,8 +10,12 @@ name: catalog
 
 on:
   workflow_dispatch:
+  # Every fifteen minutes, not once a day: a module release must be visible to installations while
+  # the person who released it is still at the keyboard. A release cannot start this workflow by
+  # itself - that would need a token stored in every module repository - so the catalogue looks
+  # (29.11.2026: the settings offered 0.2.3 while 0.2.5 was published).
   schedule:
-    - cron: '23 4 * * *'   # once a day, early enough that a release is in the catalogue before work
+    - cron: '*/15 * * * *'
   push:
     branches: [main]
     paths:
