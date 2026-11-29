@@ -174,9 +174,9 @@
       "category": "tools",
       "repository": "https://github.com/kirill-scherba/anytext-goals",
       "docs": "",
-      "latest": "0.2.2",
+      "latest": "0.2.6",
       "versions": {
-        "0.2.2": {
+        "0.2.6": {
           "addr": "127.0.0.1:7880",
           "args": [
             "-addr",
@@ -186,29 +186,29 @@
           "auto_start": true,
           "assets": {
             "linux-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.2/anytext-goals-linux-amd64",
-              "sha256": "be6717102f3ccaba223663f80c42826d365ef34bb69c9647b3db0547f2d2910c",
-              "size": 9052322
+              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.6/anytext-goals-linux-amd64",
+              "sha256": "1e6eb478aa775df8f28eda0fc77b194c6bccfca6d6aa56a6aead470a88889acc",
+              "size": 9056418
             },
             "linux-arm64": {
-              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.2/anytext-goals-linux-arm64",
-              "sha256": "7a522f498c1526a16c9c50a58c9892cd5da9c3776545f982eda89cece89f82c0",
+              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.6/anytext-goals-linux-arm64",
+              "sha256": "ebd32d2b0bed384d7b51696b2cb35b3a8b5eec8a0cbc68527e1eefe4f42f065b",
               "size": 8454306
             },
             "windows-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.2/anytext-goals-windows-amd64.exe",
-              "sha256": "d412bd7f5b483582c8dc43127cd2cdae87a7ba5a3f87649dee8bc294a8808b2b",
-              "size": 9332736
+              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.6/anytext-goals-windows-amd64.exe",
+              "sha256": "7bae44af11516613f4b44910d76666192e82a7c66b6b2476e346b96cb3be0543",
+              "size": 9336320
             },
             "darwin-arm64": {
-              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.2/anytext-goals-darwin-arm64",
-              "sha256": "e477f9137dfd6c2059fec40d357e3f638dcbdf4cdda96479a58b8b7fc28d2629",
-              "size": 8659282
+              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.6/anytext-goals-darwin-arm64",
+              "sha256": "d15d92bcab8e00f72fbe7fe99335cd5bb6ec1a69d6c09b6011fb06a119875664",
+              "size": 8659298
             },
             "darwin-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.2/anytext-goals-darwin-amd64",
-              "sha256": "3b0724a6998aff0e0f4e52f7a83133b6f171ac2e18abf52e3ed6fffc6d77a3f1",
-              "size": 9268368
+              "url": "https://github.com/kirill-scherba/anytext-goals/releases/download/v0.2.6/anytext-goals-darwin-amd64",
+              "sha256": "9a52bdd7099d2781ab22fc2340f7597c2ef247098aabdf267d747a702a8bd9b7",
+              "size": 9272480
             }
           },
           "mcp": "/mcp",
