@@ -211,7 +211,8 @@
               "size": 9268368
             }
           },
-          "mcp": "/mcp"
+          "mcp": "/mcp",
+          "agent": "/agent.md"
         }
       }
     },
