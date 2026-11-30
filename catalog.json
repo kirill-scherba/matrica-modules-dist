@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "modules": [
     {
       "id": "calendar",
@@ -68,9 +68,9 @@
       "category": "tools",
       "repository": "https://github.com/kirill-scherba/anytext-explorer",
       "docs": "",
-      "latest": "0.2.5",
+      "latest": "0.3.1",
       "versions": {
-        "0.2.5": {
+        "0.3.1": {
           "addr": "127.0.0.1:7870",
           "args": [
             "-addr",
@@ -80,29 +80,29 @@
           "auto_start": true,
           "assets": {
             "linux-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.2.5/anytext-explorer-linux-amd64",
-              "sha256": "aaf70e3cadf69b18dffe4b53a0d3f4be60ef5dcc8e3cc2b6e5b28a3762d2d506",
-              "size": 14528389
+              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.3.1/anytext-explorer-linux-amd64",
+              "sha256": "e6ceac859f56c5bc80e86c6877adacae6b53cea2ff037560497cd2cef18a0633",
+              "size": 14747055
             },
             "linux-arm64": {
-              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.2.5/anytext-explorer-linux-arm64",
-              "sha256": "59d4e7745e1e426609c6c81b78394b3796c48c9d7a20f9a88eeaf83369cfc117",
-              "size": 13547946
+              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.3.1/anytext-explorer-linux-arm64",
+              "sha256": "9225abe44672bb637569c33d5e15878e081466f2d3fbaab3041caf43984185be",
+              "size": 13731940
             },
             "windows-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.2.5/anytext-explorer-windows-amd64.exe",
-              "sha256": "fdc10fe1c1492425faa1e9397595af41768546fa66b7c954786aa4133e0e602d",
-              "size": 14723072
+              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.3.1/anytext-explorer-windows-amd64.exe",
+              "sha256": "984b0fa7c565fce184b82c6ddc37dd34eca4f15172932422089f7bab9c5ac0ff",
+              "size": 14942720
             },
             "darwin-arm64": {
-              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.2.5/anytext-explorer-darwin-arm64",
-              "sha256": "a68c5a0d69db93e4e3e090b7d528478a990ee7687c961abbc9adc4a42c2e46c7",
-              "size": 13959458
+              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.3.1/anytext-explorer-darwin-arm64",
+              "sha256": "78b1af8c7b078f1d50490d39b7aa996c672a94bbe3439549cedc25b7b1ec3175",
+              "size": 14168978
             },
             "darwin-amd64": {
-              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.2.5/anytext-explorer-darwin-amd64",
-              "sha256": "f7a084efad5567d3192aec6004bc32190492dfbf99d94a2dae3bd8a927170dbb",
-              "size": 14866432
+              "url": "https://github.com/kirill-scherba/anytext-explorer/releases/download/v0.3.1/anytext-explorer-darwin-amd64",
+              "sha256": "f925544cc8460517ae7396d32de238a88bdcdf52d9e8df17fe8e832f94150732",
+              "size": 15090720
             }
           }
         }
