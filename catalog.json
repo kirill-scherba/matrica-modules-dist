@@ -15,9 +15,9 @@
       "category": "tools",
       "repository": "https://github.com/kirill-scherba/browser-mcp",
       "docs": "",
-      "latest": "0.4.3",
+      "latest": "0.8.1",
       "versions": {
-        "0.4.3": {
+        "0.8.1": {
           "addr": "127.0.0.1:7890",
           "args": [
             "-addr",
@@ -27,29 +27,29 @@
           "auto_start": true,
           "assets": {
             "linux-amd64": {
-              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.4.3/browser-mcp-linux-amd64",
-              "sha256": "0c278b82d86a6ba0fcfee38f11d353a0338ef2cdc056b3f7f1f0c80acd1ce2c8",
-              "size": 20000928
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.8.1/browser-mcp-linux-amd64",
+              "sha256": "ef17258f1051056e754b869b0eda136e38eaf1ecfd94ddb9e0942181d2c0d228",
+              "size": 20062368
             },
             "linux-arm64": {
-              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.4.3/browser-mcp-linux-arm64",
-              "sha256": "1e0b6b8645166a498c419f4a9c1583ee82cdcd44086c0647a625744a8949b773",
-              "size": 18808992
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.8.1/browser-mcp-linux-arm64",
+              "sha256": "fe9760db91af6dc2c79527b7a141cee73e28e8027c0c5dcee5b8dae816c04e6e",
+              "size": 18874528
             },
             "windows-amd64": {
-              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.4.3/browser-mcp-windows-amd64.exe",
-              "sha256": "5f2f02fc716a7a40757441225c16bedda7fb645c0ea9f7b124536fee575c8ad3",
-              "size": 20511232
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.8.1/browser-mcp-windows-amd64.exe",
+              "sha256": "8a6a89f9a9819dc696b3bad2ea10a4fd316a60edaa92c394f11f327865c6da4f",
+              "size": 20573184
             },
             "darwin-amd64": {
-              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.4.3/browser-mcp-darwin-amd64",
-              "sha256": "1b20104f7b74328f49bbf2bd9d9895ae32cbf1412e6bee4f33278854cfac332c",
-              "size": 20475184
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.8.1/browser-mcp-darwin-amd64",
+              "sha256": "ff48e6d74fdebd323793179750469fc561e11e0725a392a9c62009412d64df8a",
+              "size": 20533760
             },
             "darwin-arm64": {
-              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.4.3/browser-mcp-darwin-arm64",
-              "sha256": "7460ee8e4313ec780acf1e2aeb04371e3c878d0537f9547b4f8be89f9d21ffa5",
-              "size": 19342546
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.8.1/browser-mcp-darwin-arm64",
+              "sha256": "32675a35c9a3ae07ea8e47ce45d8e45d821d08223a59f3355d0d91b8440aa280",
+              "size": 19393298
             }
           },
           "mcp": "/mcp"
