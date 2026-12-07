@@ -15,6 +15,9 @@
     },
     {
       "repo": "kirill-scherba/anytext-goals"
+    },
+    {
+      "repo": "kirill-scherba/browser-mcp"
     }
   ]
 }

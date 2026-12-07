@@ -3,6 +3,60 @@
   "updated": "2026-12-07",
   "modules": [
     {
+      "id": "browser",
+      "names": {
+        "ru": "Браузер",
+        "en": "Browser"
+      },
+      "description": {
+        "ru": "Живая вкладка Chromium: человек открывает окно, видит ту же страницу, входит и отдаёт управление агенту",
+        "en": "A live Chromium tab: a person opens the window, sees the same page, logs in and hands control back to the agent"
+      },
+      "category": "tools",
+      "repository": "https://github.com/kirill-scherba/browser-mcp",
+      "docs": "",
+      "latest": "0.3.6",
+      "versions": {
+        "0.3.6": {
+          "addr": "127.0.0.1:7890",
+          "args": [
+            "-addr",
+            "127.0.0.1:7890"
+          ],
+          "ui": "ui",
+          "auto_start": true,
+          "assets": {
+            "linux-amd64": {
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.3.6/browser-mcp-linux-amd64",
+              "sha256": "5cf09b9bbb4a9e76b61cbdd12e579844ba9b2b3fc7bc06831c7eeaa62920f59f",
+              "size": 19927200
+            },
+            "linux-arm64": {
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.3.6/browser-mcp-linux-arm64",
+              "sha256": "d86d8dbadf4ef32186073bf769c1aa92024bb0113922585b32d1c3af775736b4",
+              "size": 18743456
+            },
+            "windows-amd64": {
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.3.6/browser-mcp-windows-amd64.exe",
+              "sha256": "bbb2fd2c5c25e47274c732d377244793b76add9cb3200fea5e5e69feb876ff91",
+              "size": 20439040
+            },
+            "darwin-amd64": {
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.3.6/browser-mcp-darwin-amd64",
+              "sha256": "7474777b856191cd3b6ce268e69b3df9c8a720c6cf99bd0e825796cc260f1423",
+              "size": 20398960
+            },
+            "darwin-arm64": {
+              "url": "https://github.com/kirill-scherba/browser-mcp/releases/download/v0.3.6/browser-mcp-darwin-arm64",
+              "sha256": "5b5f3e8948a41de0c14685519337e085f3b55d89a4dcba980d82257f80e8e399",
+              "size": 19257586
+            }
+          },
+          "mcp": "/mcp"
+        }
+      }
+    },
+    {
       "id": "calendar",
       "names": {
         "ru": "Календарь",
